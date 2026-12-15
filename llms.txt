@@ -3,3 +3,4 @@
 > An IT-Consulting company in Stockholm Sweden
 
 - [Aurumio — home page](https://aurumio.com/index.md): Welcome to Aurumio AB, Internet Web development,Cloud hosting consulting, Data management consulting
+- [Aurumio — privacy policy](https://aurumio.com/privacy.md): What Aurumio AB processes and why, the recipients and transfers, retention, and your rights under the GDPR

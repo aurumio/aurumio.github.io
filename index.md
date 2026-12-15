@@ -46,6 +46,10 @@ We love to hear from you
 
 ### Visit Us
 
+[![Street map of the area around Vallgatan 5B in Solna, Sweden, with a marker on the office](https://aurumio.com/theme/images/map-solna.png)](https://www.google.com/maps/search/?api=1&query=Vallgatan+5B,+Solna,+Sweden)
+
+Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
+
 - **Address:** Vallgatan 5B, Solna, Sweden
 - **Phone:** [+46708860288](tel:+46708860288)
 - **Email:** [info@aurumio.com](mailto:info@aurumio.com)
@@ -61,12 +65,11 @@ An IT-consulting company based in Stockholm Sweden.
 
 ### EXPLORE AURUMIO
 
-- [Home](https://aurumio.com/)
+- [Home](https://aurumio.com/#slider)
 - [Our Services](https://aurumio.com/#services)
 - [Our Pricing](https://aurumio.com/#pricing)
 - [Contact Us](https://aurumio.com/#contact)
 
 © All Rights Reserved, Aurumio AB
 
-- [Terms & Conditions](https://aurumio.com/)
-- [Privacy](https://aurumio.com/)
+- [Privacy](https://aurumio.com/privacy.html)
