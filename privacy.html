@@ -1,107 +1,275 @@
 <!DOCTYPE html>
 <html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<title>Privacy — Aurumio AB</title>
-		<meta name="description" content="Aurumio AB (Vallgatan 5B, Solna, Sweden) is the controller of the personal data on this website. Contact us at info@aurumio.com." />
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy — Aurumio AB</title>
+<meta name="description" content="Aurumio AB (Vallgatan 5B, Solna, Sweden) is the controller of the personal data on this website. Contact us at info@aurumio.com.">
+<link rel="alternate" type="text/markdown" href="/privacy.md">
+<style>
+:root{
+  --bg:#0d1117;
+  --panel:#161b22;
+  --panel2:#10151c;
+  --card:#171f2a;
+  --border:#636e7b;
+  --text:#e6edf3;
+  --muted:#9198a1;
+  --accent:#3fb950;
+  --accent-dim:#2ea043;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:var(--mono);
+  font-size:16px;
+  line-height:1.6;
+}
+a{color:var(--accent)}
+a:hover{color:#56d364}
+a:focus-visible,button:focus-visible{
+  outline:2px solid var(--accent);
+  outline-offset:3px;
+  border-radius:2px;
+}
+.skip-link{
+  position:absolute;
+  left:-9999px;
+  top:0;
+  z-index:100;
+  background:var(--panel);
+  color:var(--text);
+  padding:12px 16px;
+  border:1px solid var(--border);
+}
+.skip-link:focus{left:0}
+.container{max-width:1080px;margin:0 auto;padding:0 20px}
 
-		<!-- mobile settings -->
-		<meta name="viewport" content="width=device-width, maximum-scale=1, initial-scale=1, user-scalable=0" />
+/* ---- header ---- */
+#header{
+  position:sticky;
+  top:0;
+  background:var(--bg);
+  border-bottom:1px solid var(--border);
+  z-index:10;
+}
+#topNav .container{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:4px 16px;
+  padding-top:10px;
+  padding-bottom:10px;
+}
+.logo{
+  color:var(--text);
+  text-decoration:none;
+  font-weight:700;
+  letter-spacing:0.02em;
+  padding:10px 0;
+}
+.logo::before{content:"$ ";color:var(--accent)}
+#topMain{
+  list-style:none;
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px;
+  margin:0;
+  padding:0;
+}
+#topMain a{
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  padding:0 10px;
+  color:var(--muted);
+  text-decoration:none;
+}
+#topMain a::before{content:"/";color:var(--muted);margin-right:10px}
+#topMain li:first-child a::before{content:none}
+#topMain a:hover,#topMain a:focus-visible{color:var(--text)}
 
-		<!-- CORE CSS -->
-		<link href="/theme/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+/* ---- generic section ---- */
+section{padding:56px 0;border-bottom:1px solid var(--border)}
+h1,h2,h3,h4{font-weight:700;line-height:1.3}
+h1{font-size:1.5rem;margin:0 0 16px}
+h2{font-size:1.35rem;margin:0 0 8px}
+h3{font-size:1.1rem;margin:0 0 8px}
+h4{font-size:1.05rem;margin:0 0 8px}
+.prompt{color:var(--accent)}
+.prompt::before{content:"$ "}
+.comment{color:var(--muted)}
+.comment::before{content:"// "}
+.section-head{margin-bottom:32px}
+.section-head hr{border:none;border-top:1px dashed var(--border);margin:16px 0 0}
+.section-head .lead{color:var(--muted);margin:8px 0 0}
+.lead{margin:0 0 8px}
 
-		<!-- THEME CSS -->
-		<link href="/theme/css/essentials.css" rel="stylesheet" type="text/css" />
-		<link href="/theme/css/layout.css" rel="stylesheet" type="text/css" />
+/* ---- privacy page ---- */
+.privacy-main{padding:56px 0 72px}
+.privacy-prose{max-width:46em;line-height:1.8}
+.privacy-prose h1{margin-bottom:24px}
+.privacy-prose h2{font-size:1.2rem;margin:40px 0 16px}
+.privacy-prose p{margin:0 0 16px}
 
-		<!-- PAGE LEVEL SCRIPTS -->
-		<link href="/theme/css/header-1.css" rel="stylesheet" type="text/css" />
-		<link href="/theme/css/color_scheme/green.css" rel="stylesheet" type="text/css" id="color_scheme" />
-		<link rel="alternate" type="text/markdown" href="/privacy.md" />
+/* ---- hero ---- */
+#slider{padding:72px 0 64px}
+#slider .cursor{
+  display:inline-block;
+  width:0.6em;
+  height:1.1em;
+  background:var(--accent);
+  vertical-align:text-bottom;
+  margin-left:4px;
+  animation:blink 1.1s steps(1) infinite;
+}
+@keyframes blink{50%{opacity:0}}
+#slider h2{color:var(--muted);font-weight:400;font-size:1.1rem;margin:0 0 24px}
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:44px;
+  padding:0 20px;
+  border:1px solid var(--accent-dim);
+  background:var(--panel);
+  color:var(--accent);
+  text-decoration:none;
+  font-family:var(--mono);
+  font-size:1rem;
+}
+.btn:hover{background:#1c2430;color:#56d364}
+.btn-primary::before{content:"$ ";color:var(--accent)}
 
-		<style>
-			/* Page-specific rules only; theme/ files are untouched. */
-			a.skip {
-				position: absolute;
-				left: -9999px;
-				top: 0;
-				background: #fff;
-				color: #333;
-				padding: 10px 16px;
-				min-height: 44px;
-				z-index: 9999;
-			}
-			a.skip:focus {
-				left: 0;
-			}
-			.privacy-header {
-				border-bottom: 1px solid #eee;
-				padding: 24px 0;
-			}
-			.privacy-header .logo img {
-				height: 34px;
-				width: auto;
-			}
-			.privacy-header a {
-				display: inline-block;
-				min-height: 44px;
-				line-height: 44px;
-			}
-			/* On narrow screens the theme turns the copyright-bar list into a
-			   block; keep the Privacy link a comfortable tap target. */
-			@media only screen and (max-width: 480px) {
-				#footer .copyright ul li a {
-					display: inline-block;
-					min-height: 44px;
-					line-height: 44px;
-				}
-			}
-			.privacy-main {
-				padding: 48px 0 72px;
-			}
-			.privacy-prose {
-				max-width: 46em;
-				line-height: 1.8;
-			}
-			.privacy-prose h1 {
-				margin-bottom: 24px;
-			}
-			.privacy-prose h2 {
-				margin-top: 40px;
-				margin-bottom: 16px;
-			}
-			.map-figure img {
-				width: 100%;
-				height: auto;
-				max-height: 500px;
-				object-fit: cover;
-				display: block;
-			}
-			.map-figure figcaption {
-				font-size: 12px;
-				color: #999;
-				margin-top: 6px;
-			}
-		</style>
-	</head>
+/* ---- callout ---- */
+.callout{padding:40px 0}
+.callout .panel{
+  border:1px solid var(--border);
+  border-left:3px solid var(--accent);
+  background:var(--panel);
+  padding:24px;
+}
+.callout h3{margin-bottom:12px}
+.callout p{margin:0;color:var(--muted)}
 
-	<body>
-		<a class="skip" href="#main">Skip to content</a>
+/* ---- cards (services + pricing) ---- */
+.cards{display:grid;gap:16px;grid-template-columns:1fr}
+@media (min-width:720px){.cards{grid-template-columns:repeat(3,1fr)}}
+.card{
+  border:1px solid var(--border);
+  background:var(--card);
+  border-radius:8px;
+  padding:24px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+.card p{margin:0;color:var(--muted)}
+.card .tag::before{content:"# ";color:var(--accent)}
 
-		<!-- Static header: no JavaScript on this page, so the theme's sticky
-		     header (which needs scripts.js) is intentionally not used here. -->
-		<div class="privacy-header">
-			<div class="container">
-				<a class="logo" href="/"><img src="/theme/images/alogob.png" alt="Aurumio AB — back to home" /></a>
-				<a href="/" style="float:right; line-height:34px;">Back to home</a>
-			</div>
-		</div>
+/* ---- price figures and badges (concept B's dark-pane treatment) ---- */
+.price{
+  font-family:var(--mono);
+  display:flex;
+  flex-direction:column;
+  gap:2px;
+}
+.price .amount{
+  font-size:1.9rem;
+  font-weight:700;
+  color:var(--text);
+  letter-spacing:-0.01em;
+  line-height:1.2;
+}
+.price .amount sup{font-size:1rem;vertical-align:super}
+.price .per{font-size:0.85rem;color:var(--muted);margin-bottom:8px}
+.badge{
+  font-family:var(--mono);
+  font-size:11px;
+  letter-spacing:0.12em;
+  text-transform:uppercase;
+  color:#0d1b24;
+  background:#67d5f2;
+  border-radius:4px;
+  padding:3px 8px;
+  align-self:flex-start;
+  font-weight:700;
+}
+.card hr{border:none;border-top:1px dashed var(--border);margin:2px 0;width:100%}
+.card .btn{align-self:flex-start;margin-top:4px}
 
-		<main id="main" class="privacy-main">
-			<div class="container">
-				<div class="privacy-prose">
-					<h1>Privacy</h1>
+.two-col{display:grid;gap:16px;grid-template-columns:1fr}
+@media (min-width:720px){.two-col{grid-template-columns:1fr 1fr}}
+.commitment{text-align:center;color:var(--muted);margin-top:32px}
+
+/* ---- contact ---- */
+#contact .map-figure{margin:0 0 16px}
+#contact .map-figure img{width:100%;height:auto;display:block;border:1px solid var(--border)}
+#contact .map-figure figcaption{font-size:12px;color:var(--muted);margin-top:6px}
+#contact address{font-style:normal}
+#contact address p{margin:0 0 8px}
+#contact address .block{display:block}
+#contact .label{color:var(--accent)}
+
+/* ---- footer ---- */
+#footer{padding:48px 0 0;color:var(--muted)}
+#footer .cols{display:grid;gap:32px;grid-template-columns:1fr}
+@media (min-width:720px){#footer .cols{grid-template-columns:2fr 1fr 1fr}}
+#footer h4{color:var(--text)}
+#footer address ul{list-style:none;margin:0;padding:0}
+#footer address li{margin-bottom:8px}
+#footer a{color:var(--muted)}
+#footer a:hover,#footer a:focus-visible{color:var(--text)}
+.footer-links{list-style:none;margin:0;padding:0}
+.footer-links a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.copyright{
+  border-top:1px solid var(--border);
+  margin-top:40px;
+  padding:16px 0;
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px 24px;
+  justify-content:space-between;
+  align-items:center;
+}
+.copyright ul{list-style:none;margin:0;padding:0}
+.copyright a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  #slider .cursor{animation:none}
+  *{transition:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div id="header">
+  <header id="topNav">
+    <div class="container">
+      <a class="logo" href="/" aria-label="Aurumio AB">Aurumio AB</a>
+      <nav aria-label="Main">
+        <ul id="topMain">
+          <li><a href="/#slider">HOME</a></li>
+          <li><a href="/#services">SERVICES</a></li>
+          <li><a href="/#ai-first">AI FIRST</a></li>
+          <li><a href="/#pricing">PRICING</a></li>
+          <li><a href="/#contact">CONTACT</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+</div>
+
+<main id="main">
+  <div class="container privacy-main">
+	<h1>Privacy</h1>
 
 					<p>Aurumio AB (Vallgatan 5B, Solna, Sweden) is the controller of the personal data on this website. Contact us at <a href="mailto:info@aurumio.com">info@aurumio.com</a>.</p>
 
@@ -130,125 +298,42 @@
 					<p>You have the right to lodge a complaint with the Swedish supervisory authority: Integritetsskyddsmyndigheten (IMY), <a href="https://www.imy.se">www.imy.se</a>, Box 8114, 104 20 Stockholm (Art. 77).</p>
 
 					<p><em>Last updated: 2026-12-15.</em></p>
-				</div>
-			</div>
-		</main>
+  </div>
+</main>
 
-		<!-- FOOTER (same markup as index.html, root-absolute links) -->
-		<footer id="footer">
-			<div class="container">
 
-				<div class="row">
 
-					<div class="col-md-5">
-						<!-- Footer Logo -->
-						<img class="footer-logo" src="/theme/images/alogob.png" alt="" />
+<footer id="footer">
+  <div class="container">
+    <div class="cols">
+      <div>
+        <p>An IT-consulting company based in Stockholm Sweden.</p>
+        <address>
+          <ul>
+            <li>Vallgatan 5B<br>170 67 Solna,Sweden</li>
+            <li>Phone: 0708 86 02 88</li>
+            <li><a href="mailto:info@aurumio.com">info@aurumio.com</a></li>
+          </ul>
+        </address>
+      </div>
+      <div>
+        <h4>EXPLORE AURUMIO</h4>
+        <ul class="footer-links">
+          <li><a href="/#slider">Home</a></li>
+          <li><a href="/#services">Our Services</a></li>
+          <li><a href="/#pricing">Our Pricing</a></li>
+          <li><a href="/#contact">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>&copy; All Rights Reserved, Aurumio AB</span>
+      <ul>
+        <li><a href="/privacy.html">Privacy</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
 
-						<!-- Small Description -->
-						<p>An IT-consulting company based in Stockholm Sweden.</p>
-
-						<!-- Contact Address -->
-						<address>
-							<ul class="list-unstyled">
-								<li class="footer-sprite address">
-									Vallgatan 5B<br>
-									170 67 Solna,Sweden<br>
-								</li>
-								<li class="footer-sprite phone">
-									Phone: 0708 86 02 88
-								</li>
-								<li class="footer-sprite email">
-									<a href="mailto:info@aurumio.com">info@aurumio.com</a>
-								</li>
-							</ul>
-						</address>
-						<!-- /Contact Address -->
-
-					</div>
-
-					<div class="col-md-3">
-
-						<!-- Links -->
-						<h4 class="letter-spacing-1">EXPLORE AURUMIO</h4>
-						<ul class="footer-links list-unstyled">
-							<li><a href="/#slider">Home</a></li>
-							<li><a href="/#services">Our Services</a></li>
-							<li><a href="/#pricing">Our Pricing</a></li>
-							<li><a href="/#contact">Contact Us</a></li>
-						</ul>
-						<!-- /Links -->
-
-					</div>
-
-					<div class="col-md-4">
-						<!-- Newsletter Form -->
-						<!--<h4 class="letter-spacing-1">KEEP IN TOUCH</h4>
-						<p>Subscribe to Our Newsletter to get Important News &amp; Offers</p>
-
-						<form class="validate" action="php/newsletter.php" method="post" data-success="Subscribed! Thank you!" data-toastr-position="bottom-right">
-							<div class="input-group">
-								<span class="input-group-addon"><i class="fa fa-envelope"></i></span>
-								<input type="email" id="email" name="email" class="form-control required" placeholder="Enter your Email">
-								<span class="input-group-btn">
-									<button class="btn btn-success" type="submit">Subscribe</button>
-								</span>
-							</div>
-						</form>
-						-->
-						<!-- /Newsletter Form -->
-
-						<!-- Social Icons -->
-						<div class="margin-top-20">
-							<!--
-							<a href="#" class="social-icon social-icon-border social-facebook pull-left" data-toggle="tooltip" data-placement="top" title="Facebook">
-
-								<i class="icon-facebook"></i>
-								<i class="icon-facebook"></i>
-							</a>
-
-							<a href="#" class="social-icon social-icon-border social-twitter pull-left" data-toggle="tooltip" data-placement="top" title="Twitter">
-
-								<i class="icon-twitter"></i>
-								<i class="icon-twitter"></i>
-							</a>
-
-							<a href="#" class="social-icon social-icon-border social-gplus pull-left" data-toggle="tooltip" data-placement="top" title="Google plus">
-
-								<i class="icon-gplus"></i>
-								<i class="icon-gplus"></i>
-							</a>
-
-							<a href="#" class="social-icon social-icon-border social-linkedin pull-left" data-toggle="tooltip" data-placement="top" title="Linkedin">
-
-								<i class="icon-linkedin"></i>
-								<i class="icon-linkedin"></i>
-							</a>
-
-							<a href="#" class="social-icon social-icon-border social-rss pull-left" data-toggle="tooltip" data-placement="top" title="Rss">
-
-								<i class="icon-rss"></i>
-								<i class="icon-rss"></i>
-							</a>
-							-->
-						</div>
-						<!-- /Social Icons -->
-
-					</div>
-
-				</div>
-
-			</div>
-
-			<div class="copyright">
-				<div class="container">
-					<ul class="pull-right nomargin list-inline mobile-block">
-						<li><a href="/privacy.html">Privacy</a></li>
-					</ul>
-					&copy; All Rights Reserved, Aurumio AB
-				</div>
-			</div>
-		</footer>
-		<!-- /FOOTER -->
-
-	</body>
+</body>
 </html>
