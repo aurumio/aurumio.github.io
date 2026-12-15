@@ -9,6 +9,8 @@ Static one-page website for Aurumio AB (IT consulting, Stockholm), hosted on Git
 ## Structure
 
 - `index.html` — the entire site (single HTML file, one-page layout with anchor navigation)
+- `index.md` — Markdown version of the page's content for AI agents; update it whenever the copy in `index.html` changes
+- `llms.txt` — llms.txt index pointing at `index.md`
 - `theme/` — Bootstrap-based CSS theme, fonts, and images; treat as vendor assets
 
 ## Development
