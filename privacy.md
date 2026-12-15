@@ -27,3 +27,23 @@ You have the right to access, rectify, erase, restrict processing of, and port y
 You have the right to lodge a complaint with the Swedish supervisory authority: Integritetsskyddsmyndigheten (IMY), [www.imy.se](https://www.imy.se), Box 8114, 104 20 Stockholm (Art. 77).
 
 _Last updated: 2026-12-15._
+
+## Footer
+
+An IT-consulting company based in Stockholm Sweden.
+
+- Vallgatan 5B
+  170 67 Solna,Sweden
+- Phone: 0708 86 02 88
+- [info@aurumio.com](mailto:info@aurumio.com)
+
+### EXPLORE AURUMIO
+
+- [Home](https://aurumio.com/#slider)
+- [Our Services](https://aurumio.com/#services)
+- [Our Pricing](https://aurumio.com/#pricing)
+- [Contact Us](https://aurumio.com/#contact)
+
+© All Rights Reserved, Aurumio AB
+
+- [Privacy](https://aurumio.com/privacy.html)

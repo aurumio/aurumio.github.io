@@ -31,14 +31,14 @@ Minimum commitment: 4 months | First month onboarding: €6,500 | Subsequent mon
 Our prices are transparent. Choose the level you like
 
 - **€95/hour** — Long-term project
-  For projects that is longer than 5 monthes
-  Learn More
+  For projects that are longer than 5 months
+  [Learn More](https://aurumio.com/#contact)
 - **POPULAR — €110/hour** — Mid-term project
-  For project between 2 and 4 monthes
-  Learn More
+  For project between 2 and 4 months
+  [Learn More](https://aurumio.com/#contact)
 - **€135/hour** — Expert service
   An expert
-  Learn More
+  [Learn More](https://aurumio.com/#contact)
 
 ## Contact Us
 
@@ -46,7 +46,7 @@ We love to hear from you
 
 ### Visit Us
 
-[![Street map of the area around Vallgatan 5B in Solna, Sweden, with a marker on the office](https://aurumio.com/theme/images/map-solna.png)](https://www.google.com/maps/search/?api=1&query=Vallgatan+5B,+Solna,+Sweden)
+[![Street map of the area around Vallgatan 5B in Solna, Sweden, with a marker on the office](https://aurumio.com/map-solna.png)](https://www.google.com/maps/search/?api=1&query=Vallgatan+5B,+Solna,+Sweden)
 
 Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
 
