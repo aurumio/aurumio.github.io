@@ -1,727 +1,444 @@
 <!DOCTYPE html>
-<!--[if IE 8]>			<html class="ie ie8"> <![endif]-->
-<!--[if IE 9]>			<html class="ie ie9"> <![endif]-->
-<!--[if gt IE 9]><!-->	<html> <!--<![endif]-->
-	<head>
-		<meta charset="utf-8" />
-		<title>Aurumio AB</title>
-		<meta name="keywords" content="HTML5,CSS3,Template" />
-		<meta name="description" content="" />
-		<meta name="Author" content="[www.stepofweb.com]" />
-
-		<!-- mobile settings -->
-		<meta name="viewport" content="width=device-width, maximum-scale=1, initial-scale=1, user-scalable=0" />
-		<!--[if IE]><meta http-equiv='X-UA-Compatible' content='IE=edge,chrome=1'><![endif]-->
-
-		<!-- WEB FONTS : use %7C instead of | (pipe) -->
-		<!--link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400%7CRaleway:300,400,500,600,700%7CLato:300,400,400italic,600,700" rel="stylesheet" type="text/css" /-->
-
-		<!-- CORE CSS -->
-		<link href="/theme/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
-
-		<!-- THEME CSS -->
-		<link href="/theme/css/essentials.css" rel="stylesheet" type="text/css" />
-		<link href="/theme/css/layout.css" rel="stylesheet" type="text/css" />
-
-		<!-- PAGE LEVEL SCRIPTS -->
-		<link href="/theme/css/header-1.css" rel="stylesheet" type="text/css" />
-		<link href="/theme/css/color_scheme/green.css" rel="stylesheet" type="text/css" id="color_scheme" />
-		<link rel="alternate" type="text/markdown" href="/index.md" />
-		<style>
-			/* Map figure (static OpenStreetMap image replacing the Google map) */
-			.map-figure {
-				margin: 0;
-			}
-			.map-figure img {
-				width: 100%;
-				height: auto;
-				display: block;
-			}
-			.map-figure figcaption {
-				font-size: 12px;
-				color: #999;
-				margin-top: 6px;
-			}
-			/* On narrow screens the theme turns the copyright-bar list into a
-			   block; keep the Privacy link a comfortable tap target. */
-			@media only screen and (max-width: 480px) {
-				#footer .copyright ul li a {
-					display: inline-block;
-					min-height: 44px;
-					line-height: 44px;
-				}
-			}
-		</style>
-	</head>
-
-	<!--
-		AVAILABLE BODY CLASSES:
-		
-		smoothscroll 			= create a browser smooth scroll
-		enable-animation		= enable WOW animations
-
-		bg-grey					= grey background
-		grain-grey				= grey grain background
-		grain-blue				= blue grain background
-		grain-green				= green grain background
-		grain-blue				= blue grain background
-		grain-orange			= orange grain background
-		grain-yellow			= yellow grain background
-		
-		boxed 					= boxed layout
-		pattern1 ... patern11	= pattern background
-		menu-vertical-hide		= hidden, open on click
-		
-		BACKGROUND IMAGE [together with .boxed class]
-		data-background="assets/images/boxed_background/1.jpg"
-	-->
-	<body class="smoothscroll enable-animation">
-
-		<!-- wrapper -->
-		<div id="wrapper">
-
-			<!-- 
-				AVAILABLE HEADER CLASSES
-
-				Default nav height: 96px
-				.header-md 		= 70px nav height
-				.header-sm 		= 60px nav height
-
-				.noborder 		= remove bottom border (only with transparent use)
-				.transparent	= transparent header
-				.translucent	= translucent header
-				.sticky			= sticky header
-				.static			= static header
-				.dark			= dark header
-				.bottom			= header on bottom
-				
-				shadow-before-1 = shadow 1 header top
-				shadow-after-1 	= shadow 1 header bottom
-				shadow-before-2 = shadow 2 header top
-				shadow-after-2 	= shadow 2 header bottom
-				shadow-before-3 = shadow 3 header top
-				shadow-after-3 	= shadow 3 header bottom
-
-				.clearfix		= required for mobile menu, do not remove!
-
-				Example Usage:  class="clearfix sticky header-sm transparent noborder"
-			-->
-			<div id="header" class="sticky transparent header-md clearfix">
-
-				<!-- TOP NAV -->
-				<header id="topNav">
-					<div class="container">
-
-						<!-- Mobile Menu Button -->
-						<button class="btn btn-mobile" data-toggle="collapse" data-target=".nav-main-collapse">
-							<i class="fa fa-bars"></i>
-						</button>
-
-						<!-- Logo -->
-						<a class="logo pull-left scrollTo" href="#top">
-							<img src="theme/images/alogow.png" alt="" />
-							<img src="theme/images/alogob.png" alt="" />
-						</a>
-
-						<!-- 
-							Top Nav 
-							
-							AVAILABLE CLASSES:
-							submenu-dark = dark sub menu
-						-->
-						<div class="navbar-collapse pull-right nav-main-collapse collapse">
-							<nav class="nav-main">
-
-								<!-- 
-									.nav-onepage
-									Required for onepage navigation links
-									
-									Add .external for an external link!
-								-->
-								<ul id="topMain" class="nav nav-pills nav-main nav-onepage">
-
-									<li class="active"><!-- HOME -->
-										<a href="#slider">
-											HOME
-										</a>
-									</li>
-									<li>
-										<a href="#services">
-											SERVICES
-										</a>
-									</li>
-									<li>
-										<a href="#ai-first">
-											AI FIRST
-										</a>
-									</li>
-									<li>
-										<a href="#pricing">
-											PRICING
-										</a>
-									</li>
-									<li>
-										<a href="#contact">CONTACT</a>
-									</li>
-								</ul>
-
-							</nav>
-						</div>
-
-					</div>
-				</header>
-				<!-- /Top Nav -->
-
-			</div>
-
-
-			<!-- SLIDER -->
-			<section id="slider" class="fullheight" style="background-image:url('/theme/images/demo/dark.jpg')">
-				<div class="overlay dark-3"><!-- dark overlay [0 to 9 opacity] --></div>
-
-				<div class="display-table">
-					<div class="display-table-cell vertical-align-middle">
-						<div class="container">
-
-							<div class="slider-featured-text text-center">
-								<h1 class="text-white wow fadeInUp" data-wow-delay="0.4s">
-									
-									<!--
-										TEXT ROTATOR
-										data-animation="fade|flip|flipCube|flipUp|spin"
-									-->
-									
-									<span class="rotate" data-animation="flip" data-speed="4000">
-										Welcome to Aurumio AB, Internet Web development,Cloud hosting consulting, Data management consulting
-									</span>
-								</h1>
-								<h2 class="weight-300 text-white wow fadeInUp" data-wow-delay="0.8s">An IT-Consulting company in Stockholm Sweden</h2>
-								<a class="btn btn-primary btn-lg wow fadeInUp" data-wow-delay="1s" href="#contact">Contact us</a>
-							</div>
-				
-						</div>
-					</div>
-				</div>
-
-			</section>
-			<!-- /SLIDER -->
-
-
-
-			<!-- CALLOUT -->
-			<section class="callout-dark heading-title heading-arrow-bottom" style="z-index:100;">
-				<div class="container">
-
-					<div class="text-center">
-						<h3 class="size-30">Everything could be solved, but some things are solved fast.</h3>
-						<p>We can't solve problems by using the same kind of thinking we used when we created them.</p>
-					</div>
-
-				</div>
-			</section>
-			<!-- /CALLOUT -->
-
-
-
-			
-
-
-			
-
-
-
-			<!-- SERVICES -->
-			<section id="services">
-				<div class="container">
-
-					<header class="text-center margin-bottom-60">
-						<h2>Our Services</h2>
-						<p class="lead font-lato"></p>
-						<hr />
-					</header>
-
-					<p class="lead"></p>
-					
-					<div class="divider divider-center divider-color"><!-- divider -->
-						<i class="fa fa-chevron-down"></i>
-					</div>
-
-					<!-- FEATURED BOXES 3 -->
-					<div class="row">
-
-						<div class="col-md-4 col-xs-6">
-							<div class="text-center">
-								<i class="ico-color ico-lg ico-rounded ico-hover et-circle-compass"></i>
-								<h4>Web Development</h4>
-								<p class="font-lato size-20">Contact us for the best solution.</p>
-							</div>
-						</div>
-						<div class="col-md-4 col-xs-6">
-							<div class="text-center">
-								<i class="ico-color ico-lg ico-rounded ico-hover et-piechart"></i>
-								<h4>Cloud Hosting</h4>
-								<p class="font-lato size-20">We can help to get it right.</p>
-							</div>
-						</div>
-						<div class="col-md-4 col-xs-6">
-							<div class="text-center">
-								<i class="ico-color ico-lg ico-rounded ico-hover et-strategy"></i>
-								<h4>Data Management</h4>
-								<p class="font-lato size-20">Any size, Anywhere.</p>
-							</div>
-						</div>						
-
-					</div>
-					<!-- /FEATURED BOXES 3 -->
-
-				</div>
-			</section>
-			<!-- /SERVICES -->
-
-
-
-			<!-- AI FIRST PROJECT -->
-			<section id="ai-first">
-				<div class="container">
-
-					<header class="text-center margin-bottom-60">
-						<h2>AI First Project</h2>
-						<p class="lead font-lato">AI-powered workforce delivering 2 large Jira tickets per month — predictable cost, real delivery</p>
-						<hr />
-					</header>
-
-					<div class="row">
-
-						<div class="col-md-6 col-sm-6 col-md-offset-1">
-							<div class="price-clean">
-								<h4>
-									<sup>€</sup>6,500<em>/first month</em>
-								</h4>
-								<h5>Onboarding</h5>
-								<hr />
-								<p>One-time onboarding month to set up the AI workforce, integrate with your tools, and align on your Jira workflow.</p>
-								<hr />
-							</div>
-						</div>
-
-						<div class="col-md-4 col-sm-4">
-							<div class="price-clean price-clean-popular">
-								<div class="ribbon">
-									<div class="ribbon-inner">AI POWERED</div>
-								</div>
-								<h4>
-									<sup>€</sup>5,000<em>/month</em>
-								</h4>
-								<h5>Monthly Retainer</h5>
-								<hr />
-								<p>Each month our AI-powered workforce resolves 2 large-sized Jira story tickets. Minimum 4-month contract.</p>
-								<hr />
-								<a href="#contact" class="btn btn-3d btn-primary">Get Started</a>
-							</div>
-						</div>
-
-					</div>
-
-					<div class="row margin-top-40">
-						<div class="col-md-8 col-md-offset-2 text-center">
-							<p class="text-muted">Minimum commitment: 4 months &nbsp;|&nbsp; First month onboarding: €6,500 &nbsp;|&nbsp; Subsequent months: €5,000</p>
-						</div>
-					</div>
-
-				</div>
-			</section>
-			<!-- /AI FIRST PROJECT -->
-
-
-			<!-- PRICING -->
-			<section id="pricing">
-				<div class="container">
-
-					<header class="text-center margin-bottom-60">
-						<h2>Our Pricing</h2>
-						<p class="lead font-lato">Our prices are transparent. Choose the level you like</p>
-						<hr />
-					</header>
-
-					<div class="row">
-
-						<div class="col-md-4 col-sm-4">
-							
-							<div class="price-clean">                                
-								<h4>
-									<sup>€</sup>95<em>/hour</em>
-								</h4>
-								<h5> Long-term project </h5>
-								<hr />
-								<p>For projects that is longer than 5 monthes</p>
-								<hr />
-								<a href="#" class="btn btn-3d btn-teal">Learn More</a>
-							</div>
-						
-						</div>
-
-						<div class="col-md-4 col-sm-4">
-							
-							<div class="price-clean  price-clean-popular">                                
-								<div class="ribbon"> 
-									<div class="ribbon-inner">POPULAR</div>
-								</div>
-								<h4>
-									<sup>€</sup>110<em>/hour</em>
-								</h4>
-								<h5> Mid-term project </h5>
-								<hr />
-								<p>For project between 2 and 4 monthes</p>
-								<hr />
-								<a href="#" class="btn btn-3d btn-teal">Learn More</a>
-							</div>
-						
-						</div>
-
-						<div class="col-md-4 col-sm-4">
-							
-							<div class="price-clean price-clean-popular"> 
-								
-								<h4>
-									<sup>€</sup>135<em>/hour</em>
-								</h4>
-								<h5> Expert service </h5>
-								<hr />
-								<p>An expert</p>
-								<hr />
-								<a href="#" class="btn btn-3d btn-primary">Learn More</a>
-							</div>
-						
-						</div>
-
-
-					</div>
-
-				</div>
-			</section>
-			<!-- /PRICING -->
-
-			<!-- CONTACT -->
-			<section id="contact">
-				<div class="container">
-
-					<header class="text-center margin-bottom-60">
-						<h2>Contact Us</h2>
-						<p class="lead font-lato">We love to hear from you</p>
-						<hr />
-					</header>
-
-
-					<div class="row">
-
-						<!-- FORM -->
-						<div class="col-md-8 col-sm-8" style="display:none">
-
-							<h3>Drop us a line or just say <strong><em>Hello!</em></strong></h3>
-
-							
-							<!--
-								MESSAGES
-								
-									How it works?
-									The form data is posted to php/contact.php where the fields are verified!
-									php.contact.php will redirect back here and will add a hash to the end of the URL:
-										#alert_success 		= email sent
-										#alert_failed		= email not sent - internal server error (404 error or SMTP problem)
-										#alert_mandatory	= email not sent - required fields empty
-										Hashes are handled by assets/js/contact.js
-
-									Form data: required to be an array. Example:
-										contact[email][required]  WHERE: [email] = field name, [required] = only if this field is required (PHP will check this)
-										Also, add `required` to input fields if is a mandatory field. 
-										Example: <input required type="email" value="" class="form-control" name="contact[email][required]">
-
-									PLEASE NOTE: IF YOU WANT TO ADD OR REMOVE FIELDS (EXCEPT CAPTCHA), JUST EDIT THE HTML CODE, NO NEED TO EDIT php/contact.php or javascript
-												 ALL FIELDS ARE DETECTED DINAMICALY BY THE PHP
-
-									WARNING! Do not change the `email` and `name`!
-												contact[name][required] 	- should stay as it is because PHP is using it for AddReplyTo (phpmailer)
-												contact[email][required] 	- should stay as it is because PHP is using it for AddReplyTo (phpmailer)
-							-->
-
-							<!-- Alert Success -->
-							<div id="alert_success" class="alert alert-success margin-bottom-30">
-								<button type="button" class="close" data-dismiss="alert" aria-hidden="true">&times;</button>
-								<strong>Thank You!</strong> Your message successfully sent!
-							</div><!-- /Alert Success -->
-
-
-							<!-- Alert Failed -->
-							<div id="alert_failed" class="alert alert-danger margin-bottom-30">
-								<button type="button" class="close" data-dismiss="alert" aria-hidden="true">&times;</button>
-								<strong>[SMTP] Error!</strong> Internal server error!
-							</div><!-- /Alert Failed -->
-
-
-							<!-- Alert Mandatory -->
-							<div id="alert_mandatory" class="alert alert-danger margin-bottom-30">
-								<button type="button" class="close" data-dismiss="alert" aria-hidden="true">&times;</button>
-								<strong>Sorry!</strong> You need to complete all mandatory (*) fields!
-							</div><!-- /Alert Mandatory -->
-
-							
-							<form action="php/contact.php" method="post" enctype="multipart/form-data">
-								<fieldset>
-									<input type="hidden" name="action" value="contact_send" />
-
-									<div class="row">
-										<div class="form-group">
-											<div class="col-md-4">
-												<label for="contact:name">Full Name *</label>
-												<input required type="text" value="" class="form-control" name="contact[name][required]" id="contact:name">
-											</div>
-											<div class="col-md-4">
-												<label for="contact:email">E-mail Address *</label>
-												<input required type="email" value="" class="form-control" name="contact[email][required]" id="contact:email">
-											</div>
-											<div class="col-md-4">
-												<label for="contact:phone">Phone</label>
-												<input type="text" value="" class="form-control" name="contact[phone]" id="contact:phone">
-											</div>
-										</div>
-									</div>
-									<div class="row">
-										<div class="form-group">
-											<div class="col-md-8">
-												<label for="contact:subject">Subject *</label>
-												<input required type="text" value="" class="form-control" name="contact[subject][required]" id="contact:subject">
-											</div>
-											<div class="col-md-4">
-												<label for="contact_department">Service</label>
-												<select class="form-control pointer" name="contact[department]">
-													<option value="">--- Select ---</option>
-													<option value="cloud">Cloud hosting</option>
-													<option value="web">Internet Web Development</option>
-													<option value="data">Data Management</option>
-													<option value="other">Other</option>
-												</select>
-											</div>
-										</div>
-									</div>
-									<div class="row">
-										<div class="form-group">
-											<div class="col-md-12">
-												<label for="contact:message">Message *</label>
-												<textarea required maxlength="10000" rows="8" class="form-control" name="contact[message]" id="contact:message"></textarea>
-											</div>
-										</div>
-									</div>
-									<div class="row">
-										<div class="form-group">
-											<div class="col-md-12">
-												<label for="contact:attachment">File Attachment</label>
-
-												<!-- custom file upload -->
-												<input class="custom-file-upload" type="file" id="file" name="contact[attachment]" id="contact:attachment" data-btn-text="Select a File" />
-												<small class="text-muted block">Max file size: 10Mb (zip/pdf/jpg/png)</small>
-
-											</div>
-										</div>
-									</div>
-
-								</fieldset>
-
-								<div class="row">
-									<div class="col-md-12">
-										<button type="submit" class="btn btn-primary"><i class="fa fa-check"></i> SEND MESSAGE</button>
-									</div>
-								</div>
-							</form>
-
-						</div>
-						
-						<!-- /FORM -->
-
-
-						<!-- INFO -->
-						<div class="col-md-12 col-sm-12">
-
-							<h2>Visit Us</h2>
-
-							<!-- 
-							Available heights
-								height-100
-								height-150
-								height-200
-								height-250
-								height-300
-								height-350
-								height-400
-								height-450
-								height-500
-								height-550
-								height-600
-							-->
-							<figure class="map-figure">
-								<a href="https://www.google.com/maps/search/?api=1&amp;query=Vallgatan+5B,+Solna,+Sweden" target="_blank" rel="noopener">
-									<img src="/theme/images/map-solna.png" width="1280" height="480" loading="lazy" alt="Street map of the area around Vallgatan 5B in Solna, Sweden, with a marker on the office" />
-								</a>
-								<figcaption>Map data &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></figcaption>
-							</figure>
-
-							<hr />
-
-							<p>
-								<span class="block"><strong><i class="fa fa-map-marker"></i> Address:</strong> Vallgatan 5B, Solna, Sweden</span>
-								<span class="block"><strong><i class="fa fa-phone"></i> Phone:</strong> <a href="tel:+46708860288">+46708860288</a></span>
-								<span class="block"><strong><i class="fa fa-envelope"></i> Email:</strong> <a href="mailto:info@aurumio.com">info@aurumio.com</a></span>
-							</p>
-
-						</div>
-						<!-- /INFO -->
-
-					</div>
-
-				</div>
-			</section>
-			<!-- /CONTACT -->
-
-
-
-			<!-- FOOTER -->
-			<footer id="footer">
-				<div class="container">
-
-					<div class="row">
-						
-						<div class="col-md-5">
-							<!-- Footer Logo -->
-							<img class="footer-logo" src="theme/images/alogob.png" alt="" />
-
-							<!-- Small Description -->
-							<p>An IT-consulting company based in Stockholm Sweden.</p>
-
-							<!-- Contact Address -->
-							<address>
-								<ul class="list-unstyled">
-									<li class="footer-sprite address">
-										Vallgatan 5B<br>
-										170 67 Solna,Sweden<br>										
-									</li>
-									<li class="footer-sprite phone">
-										Phone: 0708 86 02 88
-									</li>
-									<li class="footer-sprite email">
-										<a href="mailto:info@aurumio.com">info@aurumio.com</a>
-									</li>
-								</ul>
-							</address>
-							<!-- /Contact Address -->
-
-						</div>
-
-						<div class="col-md-3">
-
-							<!-- Links -->
-							<h4 class="letter-spacing-1">EXPLORE AURUMIO</h4>
-							<ul class="footer-links list-unstyled">
-								<li><a href="#slider">Home</a></li>
-								<li><a href="#services">Our Services</a></li>
-								<li><a href="#pricing">Our Pricing</a></li>
-								<li><a href="#contact">Contact Us</a></li>
-							</ul>
-							<!-- /Links -->
-
-						</div>
-
-						<div class="col-md-4">
-
-							<!-- Newsletter Form -->
-							<!--<h4 class="letter-spacing-1">KEEP IN TOUCH</h4>
-							<p>Subscribe to Our Newsletter to get Important News &amp; Offers</p>
-
-							<form class="validate" action="php/newsletter.php" method="post" data-success="Subscribed! Thank you!" data-toastr-position="bottom-right">
-								<div class="input-group">
-									<span class="input-group-addon"><i class="fa fa-envelope"></i></span>
-									<input type="email" id="email" name="email" class="form-control required" placeholder="Enter your Email">
-									<span class="input-group-btn">
-										<button class="btn btn-success" type="submit">Subscribe</button>
-									</span>
-								</div>
-							</form>
-							-->
-							<!-- /Newsletter Form -->
-
-							<!-- Social Icons -->
-							<div class="margin-top-20">
-								<!--
-								<a href="#" class="social-icon social-icon-border social-facebook pull-left" data-toggle="tooltip" data-placement="top" title="Facebook">
-
-									<i class="icon-facebook"></i>
-									<i class="icon-facebook"></i>
-								</a>
-
-								<a href="#" class="social-icon social-icon-border social-twitter pull-left" data-toggle="tooltip" data-placement="top" title="Twitter">
-									<i class="icon-twitter"></i>
-									<i class="icon-twitter"></i>
-								</a>
-
-								<a href="#" class="social-icon social-icon-border social-gplus pull-left" data-toggle="tooltip" data-placement="top" title="Google plus">
-									<i class="icon-gplus"></i>
-									<i class="icon-gplus"></i>
-								</a>
-
-								<a href="#" class="social-icon social-icon-border social-linkedin pull-left" data-toggle="tooltip" data-placement="top" title="Linkedin">
-									<i class="icon-linkedin"></i>
-									<i class="icon-linkedin"></i>
-								</a>
-
-								<a href="#" class="social-icon social-icon-border social-rss pull-left" data-toggle="tooltip" data-placement="top" title="Rss">
-									<i class="icon-rss"></i>
-									<i class="icon-rss"></i>
-								</a>
-								-->
-							</div>
-							<!-- /Social Icons -->
-
-						</div>
-
-					</div>
-
-				</div>
-
-				<div class="copyright">
-					<div class="container">
-						<ul class="pull-right nomargin list-inline mobile-block">
-							<li><a href="/privacy.html">Privacy</a></li>
-						</ul>
-						&copy; All Rights Reserved, Aurumio AB
-					</div>
-				</div>
-			</footer>
-			<!-- /FOOTER -->
-
-		</div>
-		<!-- /wrapper -->
-
-
-		<!-- SCROLL TO TOP -->
-		<a href="#" id="toTop"></a>
-
-
-		<!-- PRELOADER -->
-		<div id="preloader">
-			<div class="inner">
-				<span class="loader"></span>
-			</div>
-		</div><!-- /PRELOADER -->
-
-
-		<!-- JAVASCRIPT FILES -->
-		<script type="text/javascript">var plugin_path = '/theme/js/plugins/';</script>
-		<script type="text/javascript" src="/theme/js/plugins/jquery/jquery-2.2.3.min.js"></script>
-
-		<script type="text/javascript" src="/theme/js/scripts.js"></script>
-		
-		<!-- PAGELEVEL SCRIPTS -->
-		<script type="text/javascript" src="/theme/js/contact.js"></script>
-
-		
-
-	</body>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurumio AB</title>
+<link rel="alternate" type="text/markdown" href="/index.md">
+<style>
+:root{
+  --bg:#0d1117;
+  --panel:#161b22;
+  --panel2:#10151c;
+  --card:#171f2a;
+  --border:#636e7b;
+  --text:#e6edf3;
+  --muted:#9198a1;
+  --accent:#3fb950;
+  --accent-dim:#2ea043;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:var(--mono);
+  font-size:16px;
+  line-height:1.6;
+}
+a{color:var(--accent)}
+a:hover{color:#56d364}
+a:focus-visible,button:focus-visible{
+  outline:2px solid var(--accent);
+  outline-offset:3px;
+  border-radius:2px;
+}
+.skip-link{
+  position:absolute;
+  left:-9999px;
+  top:0;
+  z-index:100;
+  background:var(--panel);
+  color:var(--text);
+  padding:12px 16px;
+  border:1px solid var(--border);
+}
+.skip-link:focus{left:0}
+.container{max-width:1080px;margin:0 auto;padding:0 20px}
+
+/* ---- header ---- */
+#header{
+  position:sticky;
+  top:0;
+  background:var(--bg);
+  border-bottom:1px solid var(--border);
+  z-index:10;
+}
+#topNav .container{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:4px 16px;
+  padding-top:10px;
+  padding-bottom:10px;
+}
+.logo{
+  color:var(--text);
+  text-decoration:none;
+  font-weight:700;
+  letter-spacing:0.02em;
+  padding:10px 0;
+}
+.logo::before{content:"$ ";color:var(--accent)}
+#topMain{
+  list-style:none;
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px;
+  margin:0;
+  padding:0;
+}
+#topMain a{
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  padding:0 10px;
+  color:var(--muted);
+  text-decoration:none;
+}
+#topMain a::before{content:"/";color:var(--muted);margin-right:10px}
+#topMain li:first-child a::before{content:none}
+#topMain a:hover,#topMain a:focus-visible{color:var(--text)}
+
+/* ---- generic section ---- */
+section{padding:56px 0;border-bottom:1px solid var(--border)}
+h1,h2,h3,h4{font-weight:700;line-height:1.3}
+h1{font-size:1.5rem;margin:0 0 16px}
+h2{font-size:1.35rem;margin:0 0 8px}
+h3{font-size:1.1rem;margin:0 0 8px}
+h4{font-size:1.05rem;margin:0 0 8px}
+.prompt{color:var(--accent)}
+.prompt::before{content:"$ "}
+.comment{color:var(--muted)}
+.comment::before{content:"// "}
+.section-head{margin-bottom:32px}
+.section-head hr{border:none;border-top:1px dashed var(--border);margin:16px 0 0}
+.section-head .lead{color:var(--muted);margin:8px 0 0}
+.lead{margin:0 0 8px}
+
+/* ---- hero ---- */
+#slider{padding:72px 0 64px}
+#slider .cursor{
+  display:inline-block;
+  width:0.6em;
+  height:1.1em;
+  background:var(--accent);
+  vertical-align:text-bottom;
+  margin-left:4px;
+  animation:blink 1.1s steps(1) infinite;
+}
+@keyframes blink{50%{opacity:0}}
+#slider h2{color:var(--muted);font-weight:400;font-size:1.1rem;margin:0 0 24px}
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:44px;
+  padding:0 20px;
+  border:1px solid var(--accent-dim);
+  background:var(--panel);
+  color:var(--accent);
+  text-decoration:none;
+  font-family:var(--mono);
+  font-size:1rem;
+}
+.btn:hover{background:#1c2430;color:#56d364}
+.btn-primary::before{content:"$ ";color:var(--accent)}
+
+/* ---- callout ---- */
+.callout{padding:40px 0}
+.callout .panel{
+  border:1px solid var(--border);
+  border-left:3px solid var(--accent);
+  background:var(--panel);
+  padding:24px;
+}
+.callout h3{margin-bottom:12px}
+.callout p{margin:0;color:var(--muted)}
+
+/* ---- cards (services + pricing) ---- */
+.cards{display:grid;gap:16px;grid-template-columns:1fr}
+@media (min-width:720px){.cards{grid-template-columns:repeat(3,1fr)}}
+.card{
+  border:1px solid var(--border);
+  background:var(--card);
+  border-radius:8px;
+  padding:24px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+.card p{margin:0;color:var(--muted)}
+.card .tag::before{content:"# ";color:var(--accent)}
+
+/* ---- price figures and badges (concept B's dark-pane treatment) ---- */
+.price{
+  font-family:var(--mono);
+  display:flex;
+  flex-direction:column;
+  gap:2px;
+}
+.price .amount{
+  font-size:1.9rem;
+  font-weight:700;
+  color:var(--text);
+  letter-spacing:-0.01em;
+  line-height:1.2;
+}
+.price .amount sup{font-size:1rem;vertical-align:super}
+.price .per{font-size:0.85rem;color:var(--muted);margin-bottom:8px}
+.badge{
+  font-family:var(--mono);
+  font-size:11px;
+  letter-spacing:0.12em;
+  text-transform:uppercase;
+  color:#0d1b24;
+  background:#67d5f2;
+  border-radius:4px;
+  padding:3px 8px;
+  align-self:flex-start;
+  font-weight:700;
+}
+.card hr{border:none;border-top:1px dashed var(--border);margin:2px 0;width:100%}
+.card .btn{align-self:flex-start;margin-top:4px}
+
+.two-col{display:grid;gap:16px;grid-template-columns:1fr}
+@media (min-width:720px){.two-col{grid-template-columns:1fr 1fr}}
+.commitment{text-align:center;color:var(--muted);margin-top:32px}
+
+/* ---- contact ---- */
+#contact .map-figure{margin:0 0 16px}
+#contact .map-figure img{width:100%;height:auto;display:block;border:1px solid var(--border)}
+#contact .map-figure figcaption{font-size:12px;color:var(--muted);margin-top:6px}
+#contact address{font-style:normal}
+#contact address p{margin:0 0 8px}
+#contact address .block{display:block}
+#contact .label{color:var(--accent)}
+
+/* ---- footer ---- */
+#footer{padding:48px 0 0;color:var(--muted)}
+#footer .cols{display:grid;gap:32px;grid-template-columns:1fr}
+@media (min-width:720px){#footer .cols{grid-template-columns:2fr 1fr 1fr}}
+#footer h4{color:var(--text)}
+#footer address ul{list-style:none;margin:0;padding:0}
+#footer address li{margin-bottom:8px}
+#footer a{color:var(--muted)}
+#footer a:hover,#footer a:focus-visible{color:var(--text)}
+.footer-links{list-style:none;margin:0;padding:0}
+.footer-links a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.copyright{
+  border-top:1px solid var(--border);
+  margin-top:40px;
+  padding:16px 0;
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px 24px;
+  justify-content:space-between;
+  align-items:center;
+}
+.copyright ul{list-style:none;margin:0;padding:0}
+.copyright a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  #slider .cursor{animation:none}
+  *{transition:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<div id="header">
+  <header id="topNav">
+    <div class="container">
+      <a class="logo" href="/" aria-label="Aurumio AB">Aurumio AB</a>
+      <nav aria-label="Main">
+        <ul id="topMain">
+          <li><a href="#slider">HOME</a></li>
+          <li><a href="#services">SERVICES</a></li>
+          <li><a href="#ai-first">AI FIRST</a></li>
+          <li><a href="#pricing">PRICING</a></li>
+          <li><a href="#contact">CONTACT</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+</div>
+
+<main id="main">
+
+<section id="slider">
+  <div class="container">
+    <h1><span class="prompt">Welcome to Aurumio AB, Internet Web development,Cloud hosting consulting, Data management consulting</span><span class="cursor" aria-hidden="true"></span></h1>
+    <h2>An IT-Consulting company in Stockholm Sweden</h2>
+    <a class="btn btn-primary" href="#contact">Contact us</a>
+  </div>
+</section>
+
+<section class="callout">
+  <div class="container">
+    <div class="panel">
+      <h3><span class="prompt">Everything could be solved, but some things are solved fast.</span></h3>
+      <p>We can't solve problems by using the same kind of thinking we used when we created them.</p>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+    <div class="section-head">
+      <h2><span class="prompt">Our Services</span></h2>
+      <hr>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <h3><span class="tag">Web Development</span></h3>
+        <p>Contact us for the best solution.</p>
+      </div>
+      <div class="card">
+        <h3><span class="tag">Cloud Hosting</span></h3>
+        <p>We can help to get it right.</p>
+      </div>
+      <div class="card">
+        <h3><span class="tag">Data Management</span></h3>
+        <p>Any size, Anywhere.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ai-first">
+  <div class="container">
+    <div class="section-head">
+      <h2><span class="prompt">AI First Project</span></h2>
+      <p class="lead">AI-powered workforce delivering 2 large Jira tickets per month — predictable cost, real delivery</p>
+      <hr>
+    </div>
+    <div class="two-col">
+      <div class="card">
+        <div class="price">
+          <div class="amount"><sup>€</sup>6,500</div>
+          <div class="per">/first month</div>
+        </div>
+        <h3>Onboarding</h3>
+        <hr>
+        <p>One-time onboarding month to set up the AI workforce, integrate with your tools, and align on your Jira workflow.</p>
+      </div>
+      <div class="card">
+        <div class="badge">AI POWERED</div>
+        <div class="price">
+          <div class="amount"><sup>€</sup>5,000</div>
+          <div class="per">/month</div>
+        </div>
+        <h3>Monthly Retainer</h3>
+        <hr>
+        <p>Each month our AI-powered workforce resolves 2 large-sized Jira story tickets. Minimum 4-month contract.</p>
+        <hr>
+        <a href="#contact" class="btn btn-primary">Get Started</a>
+      </div>
+    </div>
+    <p class="commitment">Minimum commitment: 4 months &nbsp;|&nbsp; First month onboarding: €6,500 &nbsp;|&nbsp; Subsequent months: €5,000</p>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="container">
+    <div class="section-head">
+      <h2><span class="prompt">Our Pricing</span></h2>
+      <p class="lead">Our prices are transparent. Choose the level you like</p>
+      <hr>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="price">
+          <div class="amount"><sup>€</sup>95</div>
+          <div class="per">/hour</div>
+        </div>
+        <h3>Long-term project</h3>
+        <hr>
+        <p>For projects that are longer than 5 months</p>
+        <hr>
+        <a href="#contact" class="btn btn-primary">Learn More</a>
+      </div>
+      <div class="card">
+        <div class="badge">POPULAR</div>
+        <div class="price">
+          <div class="amount"><sup>€</sup>110</div>
+          <div class="per">/hour</div>
+        </div>
+        <h3>Mid-term project</h3>
+        <hr>
+        <p>For project between 2 and 4 months</p>
+        <hr>
+        <a href="#contact" class="btn btn-primary">Learn More</a>
+      </div>
+      <div class="card">
+        <div class="price">
+          <div class="amount"><sup>€</sup>135</div>
+          <div class="per">/hour</div>
+        </div>
+        <h3>Expert service</h3>
+        <hr>
+        <p>An expert</p>
+        <hr>
+        <a href="#contact" class="btn btn-primary">Learn More</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="section-head">
+      <h2><span class="prompt">Contact Us</span></h2>
+      <p class="lead">We love to hear from you</p>
+      <hr>
+    </div>
+    <h3><span class="prompt">Visit Us</span></h3>
+    <figure class="map-figure">
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Vallgatan+5B,+Solna,+Sweden" target="_blank" rel="noopener">
+        <img src="map-solna.png" width="1280" height="480" loading="lazy" alt="Street map of the area around Vallgatan 5B in Solna, Sweden, with a marker on the office">
+      </a>
+      <figcaption>Map data &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></figcaption>
+    </figure>
+    <hr>
+    <address>
+      <p>
+        <span class="block"><span class="label">Address:</span> Vallgatan 5B, Solna, Sweden</span>
+        <span class="block"><span class="label">Phone:</span> <a href="tel:+46708860288">+46708860288</a></span>
+        <span class="block"><span class="label">Email:</span> <a href="mailto:info@aurumio.com">info@aurumio.com</a></span>
+      </p>
+    </address>
+  </div>
+</section>
+
+</main>
+
+<footer id="footer">
+  <div class="container">
+    <div class="cols">
+      <div>
+        <p>An IT-consulting company based in Stockholm Sweden.</p>
+        <address>
+          <ul>
+            <li>Vallgatan 5B<br>170 67 Solna,Sweden</li>
+            <li>Phone: 0708 86 02 88</li>
+            <li><a href="mailto:info@aurumio.com">info@aurumio.com</a></li>
+          </ul>
+        </address>
+      </div>
+      <div>
+        <h4>EXPLORE AURUMIO</h4>
+        <ul class="footer-links">
+          <li><a href="#slider">Home</a></li>
+          <li><a href="#services">Our Services</a></li>
+          <li><a href="#pricing">Our Pricing</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>&copy; All Rights Reserved, Aurumio AB</span>
+      <ul>
+        <li><a href="/privacy.html">Privacy</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+</body>
 </html>
