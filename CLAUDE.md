@@ -13,7 +13,7 @@ Static one-page website for Aurumio AB (IT consulting, Stockholm), hosted on Git
 - `index.md` / `privacy.md` — Markdown twins of the two pages for AI agents; update them together with `index.html` / `privacy.html` whenever the copy changes.
 - `llms.txt` — llms.txt index pointing at `index.md` and `privacy.md`.
 - `map-solna.png` — the static OSM map strip used by `index.html`.
-- `theme/` — the old Bootstrap-based theme bundle. **No page references it any more**; the files remain in the repo as unreferenced vendor assets and can be removed in a later cleanup.
+- `theme/` — the old Bootstrap-based theme bundle, removed from the repo after the redesign (no page referenced it); the files remain in git history.
 
 ## Development
 
