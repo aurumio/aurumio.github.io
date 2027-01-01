@@ -13,6 +13,8 @@ Static one-page website for Aurumio AB (IT consulting, Stockholm), hosted on Git
 - `index.md` / `privacy.md` — Markdown twins of the two pages for AI agents; update them together with `index.html` / `privacy.html` whenever the copy changes.
 - `llms.txt` — llms.txt index pointing at `index.md` and `privacy.md`.
 - `map-solna.png` — the static OSM map strip used by `index.html`.
+- `logo.svg` — the Aurumio logo used in both page headers and as the SVG favicon.
+- `apple-touch-icon.png` — the 180×180 Apple touch icon rendered from `logo.svg` on a dark background.
 - `theme/` — the old Bootstrap-based theme bundle, removed from the repo after the redesign (no page referenced it); the files remain in git history.
 
 ## Development
@@ -23,7 +25,7 @@ No build step, package manager, or test suite. Edit the HTML directly and previe
 python3 -m http.server 8080
 ```
 
-The pages make no third-party requests (no scripts, no CDN fonts, no `theme/` assets); the only local asset is `map-solna.png`.
+The pages make no third-party requests (no scripts, no CDN fonts, no `theme/` assets); the local assets are `map-solna.png`, `logo.svg`, and `apple-touch-icon.png`.
 
 ## Deployment
 

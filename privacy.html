@@ -6,6 +6,8 @@
 <title>Privacy — Aurumio AB</title>
 <meta name="description" content="Aurumio AB (Vallgatan 5B, Solna, Sweden) is the controller of the personal data on this website. Contact us at info@aurumio.com.">
 <link rel="alternate" type="text/markdown" href="/privacy.md">
+<link rel="icon" type="image/svg+xml" href="/logo.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
 :root{
   --bg:#0d1117;
@@ -67,13 +69,16 @@ a:focus-visible,button:focus-visible{
   padding-bottom:10px;
 }
 .logo{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
   color:var(--text);
   text-decoration:none;
   font-weight:700;
   letter-spacing:0.02em;
   padding:10px 0;
 }
-.logo::before{content:"$ ";color:var(--accent)}
+.logo img{display:block;width:30px;height:30px;flex:0 0 30px}
 #topMain{
   list-style:none;
   display:flex;
@@ -253,7 +258,7 @@ h4{font-size:1.05rem;margin:0 0 8px}
 <div id="header">
   <header id="topNav">
     <div class="container">
-      <a class="logo" href="/" aria-label="Aurumio AB">Aurumio AB</a>
+      <a class="logo" href="/" aria-label="Aurumio AB"><img src="/logo.svg" alt="" width="30" height="30">Aurumio AB</a>
       <nav aria-label="Main">
         <ul id="topMain">
           <li><a href="/#slider">HOME</a></li>
